@@ -4,10 +4,6 @@ A structured archive of my SQL problem-solving practice, focusing on various pro
 
 Rather than simply storing accepted queries, each script documents the underlying SQL mechanics, edge-case pitfalls, and query optimization strategies.
 
-Following any material via courses in ANU, it is truly essential and inevitable to looking into data set, manipulating it be cleaned, concise and easy to put as an input.
-
-Let's keep practicing!.
-
 ---
 
 ## Repository Structure
